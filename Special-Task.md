@@ -1,4 +1,4 @@
-## Queries
+## Query
 ```SQL
 select month_id, -- i had to put month as the time stamp makes my eyes bleed :)
        year_id,
