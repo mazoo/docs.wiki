@@ -67,4 +67,4 @@ from (select month_id,
 +----------+---------+------------------------+----------------------+------------------+------------+
 12 rows in set (9.502 sec)
 ```
-The data comes from [here](../../blob/master/special-task-create-insert.sql).
+The data comes from [here](../blob/master/special-task-create-insert.sql).
