@@ -48,6 +48,7 @@ from (select month_id,
       group by 1, 2, 3, 4) as tbl1
 ```
 ## Output
+Output as a file [here](../blob/master/output.csv).
 ```
 +----------+---------+------------------------+----------------------+------------------+------------+
 | month_id | year_id | reporting_period_start | reporting_period_end | reported_revenue | MRR        |
